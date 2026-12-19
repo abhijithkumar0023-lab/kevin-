@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background-color: #FCF8F2;
+  color: #2E0C0F;
+  font-family: 'EB Garamond', Georgia, serif;
+  font-variant-numeric: lining-nums proportional-nums;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.num-garamond {
+  font-family: 'EB Garamond', Georgia, serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.grad-burgundy-capabilities { background: linear-gradient(135deg, #541B1E 0%, #3E1216 48%, #1C0608 100%); }
+.grad-burgundy-artisan { background: linear-gradient(118deg, #3D1014 0%, #6A2C2F 52%, #24080B 100%); }
+.grad-burgundy-footer { background: linear-gradient(118deg, #46201F 0%, #5F2728 38%, #6D3133 68%, #471D1E 88%, #3B1F1E 100%); }
+.grad-sand-card { background: linear-gradient(180deg, #EBD5B3 0%, #F7EBDA 54%, #FFFFFF 100%); }
+.grad-accent-tile { background: linear-gradient(145deg, #F3E2C6 0%, #E6C99E 100%); }
+
+@keyframes playfulFloat {
+  0% { transform: scale(1.02) translate3d(0,0,0); }
+  50% { transform: scale(1.09) translate3d(-1%,-0.8%,0); }
+  100% { transform: scale(1.02) translate3d(0,0,0); }
+}
+.hero-ambient-zoom { animation: playfulFloat 7.2s ease-in-out infinite; }
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee { display: flex; width: max-content; animation: marquee 32s linear infinite; }
+
+@keyframes aboutCardsRight {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+.about-card-track {
+  animation: aboutCardsRight 28s linear infinite;
+}
+.about-card-track:hover {
+  animation-play-state: paused;
+}
